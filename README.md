@@ -16,6 +16,16 @@ ReleaseのAssetsから `Orchard-0.4.0-r4-macos-arm64.zip` と `SHA256SUMS` を�
 
 [旧r3のRelease](https://github.com/shin4141/orchard-agent-guardian/releases/tag/v0.4.0-r3) · [旧r3の導入・更新資料](versions/0.4-build12/README.ja.md)
 
+## Codex Hook（Release 3）/ Codex Hook (Release 3)
+
+指定したプロジェクトフォルダで Codex が実行するシェルコマンドを実行前に確認し、入力欄の依頼と作用を結びつけられないときに HOLD する Hook です。r4 アプリとは別に配布します。必要かどうかは AI の賢さではなく、AI が持つ権限と、失敗したときに誰が損を負うかで決まります。
+
+A hook that checks shell commands Codex runs in a project folder you choose before execution, and can HOLD them when their effects cannot be connected to your request. It is distributed separately from the r4 app. Whether you need it depends on what your agent can do and who bears the loss, not on how smart it is.
+
+[![When do you need Orchard?](hook/docs/boundary.svg)](hook/README.md)
+
+[Hook README](hook/README.md) · [INSTALL（日本語）](hook/INSTALL.ja.md)
+
 ## Orchard Agent Guardian 🍎 — 36-second Brand Concept Film
 
 [![Play the Orchard Agent Guardian concept film (36 seconds)](https://shin4141.github.io/orchard-agent-guardian/orchard-agent-guardian-x-thumbnail.jpg)](https://shin4141.github.io/orchard-agent-guardian/)

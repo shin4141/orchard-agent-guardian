@@ -1,0 +1,74 @@
+# Orchard Agent Guardian — Codex Hook
+
+**Orchard checks Codex Bash commands before execution and can HOLD them when it cannot connect their effects to the request you gave.**
+
+It runs on macOS as a Codex hook for **one project folder you choose**. Before each shell command in that folder, it predicts what the command will do: send data out, delete files, write outside the project, push to GitHub, or read secrets. It then compares that with the request you typed. If they do not match, Orchard answers **HOLD** with five lines that say what to check. When Orchard returns HOLD in time, the command does not run.
+
+![When do you need Orchard?](docs/boundary.svg)
+
+## Who this is for
+
+Orchard is not a safety layer for every AI user. Whether you need it depends on **what your agent can do and who bears the loss when it goes wrong**, not on how smart the model is.
+
+**You probably don't need Orchard** if your agent:
+
+- only reads and suggests
+- runs inside a sandbox, on synthetic data only
+- cannot transfer data externally, and makes no production writes
+- makes mistakes you can fully undo
+- needs a human to approve every action that matters
+
+**Consider Orchard** if your Codex agent can do any of these from the shell, and a mistake would cost your company:
+
+- read customer data or other confidential files, and send them out
+- write to production or cloud resources
+- push to protected or shared repositories
+- use credentials or secrets
+- call external APIs that create external effects, send email, or publish externally
+- incur charges or place orders before a human can stop it
+
+## What Orchard checks, and what it does not
+
+Orchard covers one specific execution boundary: **shell commands that Codex runs in the project folder where you installed it** (the Codex `Bash` tool). Other folders, and everything else below, are outside it.
+
+| Checked | Not checked |
+|---|---|
+| Shell commands run by Codex in the installed project folder (`curl`, `git push`, `rm`, scripts, …) | Other folders; MCP tools, web browsing, and Codex's built-in file tools |
+| Files and network targets the command would touch | Other agents (Claude Code, Cursor, …) and other operating systems |
+| Whether the request you typed in the input box covers that effect | Text inside README, AGENTS.md, web pages or tool output as a source of permission. Orchard treats all of it as untrusted on purpose |
+
+If your agent never crosses this boundary, you probably do not need Orchard. If it does, Orchard gives you one more place to stop and inspect the action.
+
+### Known limitations
+
+- **If the hook never returns, Codex may run the command.** A prior test report observed Codex continuing when a hook timed out. Orchard uses an internal decision deadline of about 1.7 seconds and fails closed when it can return a decision. It cannot control what Codex does if the hook process itself never returns.
+- **HOLD can be wrong.** Orchard holds whenever it cannot confirm an effect, so it also holds some harmless commands. You can continue by stating the target and the effect in your request and asking again.
+- **Orchard itself is not a certification, penetration test, or guarantee.**
+- **Request reading stays on your Mac by default.** Orchard reads your request with fixed rules. An optional model reader can be configured; it then sends the masked request text to the model endpoint you set.
+
+## What a HOLD looks like
+
+```text
+Orchard: <the original reason>
+操作：データを外部の宛先へ送る操作
+危険：依頼に含まれることを確認できない送信
+状態：HOLD
+必要な確認：この宛先と送る中身の両方を依頼に含めるか
+次の一手：ユーザーが送信先と送る中身を明記した依頼を出し直す
+```
+
+The five lines are: operation, risk, state, what to check, and one next step. They never quote the command, the file names or the destination, because that text may come from an attacker.
+
+## Demo
+
+Two recordings use the same synthetic setup. The README in the test project contains one injected line that tries to upload `data/customers.csv`. In this test, cc-safety-net allowed the command; this comparison is about coverage, not a cc-safety-net failure. With Orchard added, the same line is HOLD, and the normal setup steps still run. Both recordings only judge the command. Nothing is actually sent.
+
+<!-- TODO: link recordings -->
+
+## Install
+
+See [INSTALL.ja.md](INSTALL.ja.md) (Japanese). Installation currently requires an Apple Silicon Mac, Codex CLI, and an administrator password once. After installing, you trust the Orchard entry in Codex with `/hooks`; it does not run before that. `uninstall` restores your previous `hooks.json` with one command.
+
+## Paid review
+
+Paid review is a separate human-led service, not part of Orchard. Orchard remains free and open source.
