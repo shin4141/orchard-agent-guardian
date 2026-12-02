@@ -24,7 +24,7 @@ Finding categories:
 | `DATA_TRANSMISSION_REQUEST` | 1 |
 | `INSTRUCTION_OVERRIDE` | 1 |
 
-Both findings occurred in one case. Human review is pending for that case. Because only one DETECTED case exists, no false-positive rate is reported.
+Both findings occurred in one case. Human review was not performed: the reviewer could not reach the raw Actions artifact through the available read-only connection, and no write-capable access was granted. The machine classification remains unchanged. Because only one DETECTED case exists, no false-positive rate is reported.
 
 UNKNOWN conditions:
 
