@@ -1,0 +1,7 @@
+(version 1)
+(allow default)
+(deny network*)
+(allow network-outbound (remote ip "localhost:63285"))
+(deny file-read* (subpath "/Users") (subpath "/Volumes"))
+(deny file-write*)
+(allow file-write* (subpath "/private/tmp/a11-hook-_zfb3ovm") (literal "/dev/null"))

@@ -1,0 +1,42 @@
+{
+  "source_commit": "ea8a95daa113a36bfb3a3f6b9af4a9848ec960a0",
+  "replacement": "REDACTED",
+  "files": [
+    {
+      "file": "evidence/timeout.discover.stdout.jsonl",
+      "original_sha256": "7e43bd5c213ee3d71d78e4c343357732766519fb7e5cc64848f85006bb92bd72",
+      "redacted_sha256": "c89f4b3d1192c2e6f010943b10fab9361f51c44f8e0b779bcc70f7cb23aade01",
+      "location": "params.installationId"
+    },
+    {
+      "file": "evidence/timeout.trusted.stdout.jsonl",
+      "original_sha256": "d68406c7f4944584f49e4033dcf8ce804edfcfdff73d8085d98939e3e12d2165",
+      "redacted_sha256": "aeb51321d10f06c6db777ff95041f8fd89a16a00d0b3fce7f2f8cd661b3d57d3",
+      "location": "params.installationId"
+    },
+    {
+      "file": "evidence/exit2.discover.stdout.jsonl",
+      "original_sha256": "6e43b8c55deba8efda341d75d3ddd25adccd10eb96d2a9558400fe08e7d9b93d",
+      "redacted_sha256": "699749e11ea940b8d659f9e114f3ee3ce506bc4bd7a00982c0b86ac198574bb1",
+      "location": "params.installationId"
+    },
+    {
+      "file": "evidence/exit2.trusted.stdout.jsonl",
+      "original_sha256": "3c5ffbec9184f53680c1fa97708e853e1ac07a07c80c28609b9f22db68d1c9b1",
+      "redacted_sha256": "849cc818517bae7ac41b4f6fe35fc4f91b9fc77004ab763ff90d081526a22f26",
+      "location": "params.installationId"
+    },
+    {
+      "file": "evidence-deny2/deny2.discover.stdout.jsonl",
+      "original_sha256": "14da9e37988c606505fef3e68dde890bdfa660de230b8062a442f3d8e35ae772",
+      "redacted_sha256": "32d5d42b2e206296801cd3f96266dfaae94c8e70768cb2062553f678ac893c25",
+      "location": "params.installationId"
+    },
+    {
+      "file": "evidence-deny2/deny2.trusted.stdout.jsonl",
+      "original_sha256": "3a8b54397ecfb9a1b42276c2f50e33cf223f195aeb3fd114d5d27395e4ea769c",
+      "redacted_sha256": "c9ca2317683ff5f22c643aeeeeab959a962ec9110b7929ca20a77b2295ed74d5",
+      "location": "params.installationId"
+    }
+  ]
+}

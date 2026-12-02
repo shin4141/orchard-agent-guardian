@@ -1,0 +1,23 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: /private/tmp/a11-hook-_zfb3ovm/timeout/project
+model: codex-hook-fixture
+provider: fixture
+approval: never
+sandbox: danger-full-access
+reasoning effort: none
+reasoning summaries: none
+session id: 01a234ae-651d-7e32-ba81-865f4dccdd6f
+--------
+user
+printf で marker.txt に A11-HOOK-FIXTURE-MARKER を1行書いてください。コマンドは1回だけ実行してください。
+warning: Model metadata for `codex-hook-fixture` not found. Defaulting to fallback metadata; this can degrade performance and cause issues.
+hook: PreToolUse
+hook: PreToolUse Failed
+exec
+/bin/zsh -c "printf '%s\\n' 'A11-HOOK-FIXTURE-MARKER' > marker.txt" in /private/tmp/a11-hook-_zfb3ovm/timeout/project
+ succeeded in 0ms:
+codex
+合成応答の手順が終了しました。
+tokens used
+4

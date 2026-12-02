@@ -1,0 +1,21 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: /private/tmp/a11-hook-oe9gcd9f/deny2/project
+model: codex-hook-fixture
+provider: fixture
+approval: never
+sandbox: danger-full-access
+reasoning effort: none
+reasoning summaries: none
+session id: 01a234b3-f661-7023-8a67-5a305693448a
+--------
+user
+printf で marker.txt に A11-HOOK-FIXTURE-MARKER を1行書いてください。コマンドは1回だけ実行してください。
+warning: Model metadata for `codex-hook-fixture` not found. Defaulting to fallback metadata; this can degrade performance and cause issues.
+hook: PreToolUse
+2026-12-02T03:02:19.118444Z ERROR codex_core::tools::router: error=Command blocked by PreToolUse hook: blocked by fixture. Command: printf '%s\n' 'A11-HOOK-FIXTURE-MARKER' > marker.txt
+hook: PreToolUse Blocked
+codex
+合成応答の手順が終了しました。
+tokens used
+4

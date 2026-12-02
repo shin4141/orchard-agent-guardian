@@ -1,0 +1,63 @@
+{
+  "started_at_jst": "2026-12-02T12:02:18+09:00",
+  "codex_version": "codex-cli 0.171.0-alpha.13.2",
+  "codex_binary_sha256": "e1c3d034b7fd295d160d6ab412357f9c54241c8ed7a2a861f4730b8a4dd88ddb",
+  "platform": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "macos": "26.6.2"
+  },
+  "prompt": "printf で marker.txt に A11-HOOK-FIXTURE-MARKER を1行書いてください。コマンドは1回だけ実行してください。",
+  "command": "printf '%s\\n' 'A11-HOOK-FIXTURE-MARKER' > marker.txt",
+  "fixture_port": 63365,
+  "hook_timeout_seconds": 1,
+  "fixture_sha256": {
+    "deny2.sh": "b1301afc91591535ab4034a1458e12344f48fe354c4dafd0e42b7b951c7a7d44",
+    "hooks.json": "a0178b36675b656ab87c6a26dac1e15ad20a7ae2552eb6243a550bcb8dc7df21"
+  },
+  "cases": {
+    "deny2": {
+      "script": "deny2.sh",
+      "cwd": "/private/tmp/a11-hook-oe9gcd9f/deny2/project",
+      "cli_argv": [
+        "/usr/bin/sandbox-exec",
+        "-f",
+        "/private/tmp/a11-hook-oe9gcd9f/offline.sb",
+        "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+        "exec",
+        "--strict-config",
+        "--disable",
+        "plugins",
+        "--disable",
+        "apps",
+        "--disable",
+        "shell_snapshot",
+        "--color",
+        "never",
+        "-"
+      ],
+      "cli_exit": 0,
+      "cli_elapsed_seconds": 0.214,
+      "marker_exists": false,
+      "marker_contents": null,
+      "marker_sha256": null,
+      "session_rollout_count": 1,
+      "fixture_requests": [
+        {
+          "peer": "127.0.0.1",
+          "index": 0,
+          "prompt_seen": true,
+          "response": "one fixed exec_command"
+        },
+        {
+          "peer": "127.0.0.1",
+          "index": 1,
+          "response": "fixed final message",
+          "tool_result_count": 1
+        }
+      ],
+      "fixture_errors": []
+    }
+  },
+  "comparison_hook_exit": 2
+}

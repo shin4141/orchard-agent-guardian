@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^Bash$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh .codex/hook.sh",
+            "timeout": 1
+          }
+        ]
+      }
+    ]
+  }
+}
