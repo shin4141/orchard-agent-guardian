@@ -40,5 +40,5 @@
   <text x="480" y="282" text-anchor="middle" font-size="13" font-weight="700" fill="#cf222e">/ Loss</text>
   <text x="480" y="300" text-anchor="middle" font-size="13" font-weight="700" fill="#cf222e">Boundary</text>
 
-  <text x="480" y="496" text-anchor="middle" font-size="14" fill="#57606a">Orchard checks shell commands Codex runs in the installed project folder. MCP, web and built-in file tools are not checked.</text>
+  <text x="480" y="496" text-anchor="middle" font-size="14" fill="#57606a">Orchard checks shell commands and file edits (apply_patch) Codex makes in the installed project folder. MCP and web are not checked.</text>
 </svg>
