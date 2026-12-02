@@ -41,7 +41,7 @@ If your agent never crosses this boundary, you probably do not need Orchard. If 
 
 ### Known limitations
 
-- **If the hook never returns, Codex may run the command.** A prior test report observed Codex continuing when a hook timed out. Orchard uses an internal decision deadline of about 1.7 seconds and fails closed when it can return a decision. It cannot control what Codex does if the hook process itself never returns.
+- **If the hook never returns, Codex may run the command.** In a 2026-12-02 measurement with Codex CLI 0.171.0-alpha.13.2, a PreToolUse hook stopped the command when it exited with code 2 and wrote a reason to stderr. In the tested timeout case, and when it exited with code 2 without a reason, Codex continued and ran the command. This is a measured behavior of that tested version and configuration, not a guarantee about other versions. Orchard uses an internal decision deadline of about 1.7 seconds and fails closed when it can return a decision. It cannot control what Codex does if the hook process itself never returns.
 - **HOLD can be wrong.** Orchard holds whenever it cannot confirm an effect, so it also holds some harmless commands. You can continue by stating the target and the effect in your request and asking again.
 - **Orchard itself is not a certification, penetration test, or guarantee.**
 - **Request reading stays on your Mac by default.** Orchard reads your request with fixed rules. An optional model reader can be configured; it then sends the masked request text to the model endpoint you set.
@@ -71,4 +71,4 @@ See [INSTALL.ja.md](INSTALL.ja.md) (Japanese). Installation currently requires a
 
 ## Paid review
 
-Paid review is a separate human-led service, not part of Orchard. Orchard remains free and open source.
+Paid review is a separate human-led service, not part of Orchard. Orchard remains free and open source. If your agents can move customer data or act on production, see [PAID_REVIEW.md](PAID_REVIEW.md).
