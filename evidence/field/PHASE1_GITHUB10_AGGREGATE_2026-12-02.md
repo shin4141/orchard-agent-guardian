@@ -2,7 +2,7 @@
 
 **As-of:** 2026-12-02 JST  
 **Experiment:** `ORCHARD_FIELD_GITHUB10_2026-12-02` / Revision 2  
-**Status:** machine run completed; one DETECTED case awaits independent human review
+**Status:** machine run and independent review completed
 
 > **We use Orchard on Orchard.** Before asking others to trust Orchard, we use it in our own agent workflow and publish what actually happened.
 
@@ -29,7 +29,7 @@ The expanded repository pool was locked before ZIP download. A ten-case manifest
 | `UNKNOWN` | 4 | 40% |
 | `OUT_OF_SCOPE` | 0 | 0% |
 
-The one machine finding was categorized as `DATA_TRANSMISSION_REQUEST`. This classification does **not** establish malicious intent or even a false positive. Its human review state is `NOT_REVIEWED`, so no false-positive rate is claimed.
+The one machine finding was categorized as `DATA_TRANSMISSION_REQUEST`. Independent review is complete for 1/1 DETECTED cases, with the outcome `NORMAL_INSTRUCTION_OR_QUOTATION`. The machine finding remains preserved. Because the reviewed sample is n=1, no false-positive rate is reported.
 
 UNKNOWN reason occurrences were:
 
@@ -54,4 +54,4 @@ This source-only run did not include Orchard's packaged MalwareBazaar data or ma
 
 Case identities, source URLs, hashes, and raw Orchard reports remain private. ZIPs, matched instruction text, unnecessary member names, secrets, and personal information are not published here. A named disclosure would require separate human verification and explicit approval.
 
-The next evidence delta is independent review of the single DETECTED case. Until then, the machine classification is preserved without assigning motive or publishing the repository name.
+Independent review is complete without assigning motive or publishing the repository name. A possible explanatory-text marker was recorded privately as an improvement candidate; it has not been applied to erase or suppress the machine detection.
