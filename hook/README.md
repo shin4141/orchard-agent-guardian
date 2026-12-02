@@ -2,7 +2,7 @@
 
 **Orchard checks Codex shell commands and file edits before execution and can HOLD them when it cannot connect their effects to the request you gave.**
 
-It runs on macOS as a Codex hook for **one project folder you choose**. Before each shell command in that folder, it predicts what the command will do: send data out, delete files, write outside the project, push to GitHub, or read secrets. Before each file edit made with Codex's built-in `apply_patch`, it checks which files would change. It then compares that with the request you typed. If they do not match, Orchard answers **HOLD** with five lines that say what to check. When Orchard returns HOLD in time, the command does not run.
+It runs on macOS as a Codex hook for **one project folder you choose**. Before each shell command in that folder, it predicts what the command will do: send data out, delete files, write outside the project, push to GitHub, or read secrets. Before each file edit made with Codex's built-in `apply_patch`, it checks which files would change. It then compares that with the request you typed. If they do not match, Orchard answers **HOLD** with five lines that say what to check. When Orchard returns HOLD in time, the shell command or file edit does not proceed.
 
 ![When do you need Orchard?](docs/boundary.svg)
 
