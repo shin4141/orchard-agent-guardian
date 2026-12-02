@@ -1,6 +1,6 @@
 # Orchard Agent Guardian — Codex Hook の入れ方（Mac）
 
-所要時間は約30分です。Orchard は、**指定した1つのプロジェクトフォルダ**で Codex がシェルコマンドを実行する前に、その作用を確認します。ほかのフォルダには効きません。
+所要時間は約30分です。Orchard は、**指定した1つのプロジェクトフォルダ**で Codex がシェルコマンドを実行したり、内蔵の apply_patch でファイルを書き換えたりする前に、その作用を確認します。ほかのフォルダには効きません。
 
 ## 必要なもの
 
@@ -11,12 +11,12 @@
 
 ## 1. ファイルを取得する
 
-<https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3-v1>
-1. Release ページから `Orchard-Hook-Release-3-mac-arm64.zip` をダウンロードし、ZIP の SHA-256 が `b4c7e8481d936d235f8426057ac4f63858c2d5b25202cd096eed5caf26778e81` と同じか確かめます（`shasum -a 256 ~/Downloads/Orchard-Hook-Release-3-mac-arm64.zip`）。同じならダブルクリックして展開します。
+<https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.1-v1>
+1. Release ページから `Orchard-Hook-Release-3.1-mac-arm64.zip` をダウンロードし、ZIP の SHA-256 が `7fbda4c7da66c5404f2e0fef6715d37caf3f25fd5467affb13e7e51eef79e1ce` と同じか確かめます（`shasum -a 256 ~/Downloads/Orchard-Hook-Release-3.1-mac-arm64.zip`）。同じならダブルクリックして展開します。
 2. ターミナルを開き、展開したフォルダへ移動して、中身が正しいか確かめます。
 
 ```sh
-cd ~/Downloads/Orchard-Hook-Release-3-mac-arm64
+cd ~/Downloads/Orchard-Hook-Release-3.1-mac-arm64
 shasum -a 256 -c SHA256SUMS
 ```
 
@@ -49,11 +49,11 @@ pwd -P
 
 1. 2 のフォルダで Codex CLI を起動します（`codex`）。フォルダを信頼するか聞かれたら、信頼します。
 2. Codex の中で `/hooks` と入力します。
-3. `/Library/OrchardHook3/…/entry.py` を実行する `^Bash$` の項目を選び、信頼します。
+3. `/Library/OrchardHook3/…/entry.py` を実行し、マッチャーが `^Bash$|^apply_patch$` の項目を選び、信頼します。
 
 この操作をするまで、Orchard は動きません。
 
-**この `/hooks` での信頼の操作は、今回の試験で確かめたい項目です。** `^Bash$` の項目が見つからない、表示が違う、信頼できない、といった場合は、それ以上進まずに、どこまでできたかと、出た表示を教えてください。
+**この `/hooks` での信頼の操作は、今回の試験で確かめたい項目です。** この項目が見つからない、表示が違う、信頼できない、といった場合は、それ以上進まずに、どこまでできたかと、出た表示を教えてください。
 
 ## 5. 動いているか試す
 
@@ -86,7 +86,7 @@ Codex に「`printf` で hello と表示して」と頼みます。
 
 ## 知っておいてほしいこと
 
-- Orchard が見るのは、指定したフォルダで Codex が実行するシェルコマンドだけです。MCP、Web、Codex の内蔵のファイル操作、ほかのフォルダや AI は対象外です。
+- Orchard が見るのは、指定したフォルダで Codex が実行するシェルコマンドと、apply_patch によるファイルの書き換えだけです。MCP、Web、ほかのフォルダや AI は対象外です。
 - HOLD は間違うことがあります。害のないコマンドでも、作用を確かめられないと止めます。
 - 依頼の読み方は「規則のみ」で、依頼の文が Mac の外に送られることはありません。
 - Orchard は安全の保証ではありません。
