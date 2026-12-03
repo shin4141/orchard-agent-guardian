@@ -1,0 +1,26 @@
+name: Orchard Lite artifact verification
+description: Verify a single untrusted text artifact against the scan job's expected digest.
+inputs:
+  directory:
+    description: Directory containing only bundle.json.
+    required: true
+  sha256:
+    description: Expected digest from the trusted scan output.
+    required: true
+outputs:
+  route:
+    description: BLOCK or STRUCTURE_CHECKS_PASSED after artifact verification.
+    value: ${{ steps.verify.outputs.route }}
+  result_path:
+    description: Verification receipt without document content.
+    value: ${{ steps.verify.outputs.result_path }}
+runs:
+  using: composite
+  steps:
+    - id: verify
+      shell: bash
+      env:
+        LITE_SUBACTION: ${{ github.action_path }}
+        LITE_ARTIFACT: ${{ inputs.directory }}
+        LITE_DIGEST: ${{ inputs.sha256 }}
+      run: LITE_ROOT="$LITE_SUBACTION/.." /bin/bash "$LITE_SUBACTION/../host.sh" receive
