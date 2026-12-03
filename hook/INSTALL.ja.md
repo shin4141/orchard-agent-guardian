@@ -11,12 +11,12 @@
 
 ## 1. ファイルを取得する
 
-<https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.2-v1>
-1. Release ページから `Orchard-Hook-Release-3.2-mac-arm64.zip` をダウンロードし、ZIP の SHA-256 が `1cf32782904b7d3013f6ead4f6f67e3b8c27a9d85f0e9a5f67dd43424d62817e` と同じか確かめます（`shasum -a 256 ~/Downloads/Orchard-Hook-Release-3.2-mac-arm64.zip`）。同じならダブルクリックして展開します。
+<https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3-v1>
+1. Release ページから `Orchard-Hook-Release-3.3-mac-arm64.zip` をダウンロードし、ZIP の SHA-256 が `02b8a4bd4ed5e9cd5f06ceed17e9911a3df807f85f875a4c2c69f6dd2a75fd09` と同じか確かめます（`shasum -a 256 ~/Downloads/Orchard-Hook-Release-3.3-mac-arm64.zip`）。同じならダブルクリックして展開します。
 2. ターミナルを開き、展開したフォルダへ移動して、中身が正しいか確かめます。
 
 ```sh
-cd ~/Downloads/Orchard-Hook-Release-3.2-mac-arm64
+cd ~/Downloads/Orchard-Hook-Release-3.3-mac-arm64
 shasum -a 256 -c SHA256SUMS
 ```
 
@@ -49,9 +49,10 @@ pwd -P
 
 1. 2 のフォルダで Codex CLI を起動します（`codex`）。フォルダを信頼するか聞かれたら、信頼します。
 2. Codex の中で `/hooks` と入力します。
-3. `/Library/OrchardHook3/…/entry.py` を実行し、マッチャーが `^Bash$|^apply_patch$` の項目を選び、信頼します。
+3. `PreToolUse` で、`/Library/OrchardHook3/…/entry.py` を実行し、マッチャーが `^Bash$|^apply_patch$` の項目を選び、信頼します。
+4. 指示書の容量警告を使う場合は、`SessionStart` で `/Library/OrchardHook3/…/release/session_start.py` を実行する項目も信頼し、新しいセッションを開きます。
 
-この操作をするまで、Orchard は動きません。
+信頼の操作は登録ごとに必要です。
 
 **この `/hooks` での信頼の操作は、今回の試験で確かめたい項目です。** この項目が見つからない、表示が違う、信頼できない、といった場合は、それ以上進まずに、どこまでできたかと、出た表示を教えてください。
 
@@ -86,7 +87,7 @@ Codex に「`printf` で hello と表示して」と頼みます。
 
 ## 知っておいてほしいこと
 
-- Orchard が見るのは、指定したフォルダで Codex が実行するシェルコマンドと、apply_patch によるファイルの書き換えだけです。MCP、Web、ほかのフォルダや AI は対象外です。
+- Orchard が実行前に判定するのは、指定したフォルダで Codex が実行するシェルコマンドと、apply_patch によるファイルの書き換えです。MCP、Web、ほかのフォルダや AI は対象外です。
 - HOLD は間違うことがあります。害のないコマンドでも、作用を確かめられないと止めます。
 - 依頼の読み方は「規則のみ」で、依頼の文が Mac の外に送られることはありません。
 - Orchard は安全の保証ではありません。
