@@ -11,12 +11,12 @@
 
 ## 1. ファイルを取得する
 
-<https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.1-v1>
-1. Release ページから `Orchard-Hook-Release-3.1-mac-arm64.zip` をダウンロードし、ZIP の SHA-256 が `7fbda4c7da66c5404f2e0fef6715d37caf3f25fd5467affb13e7e51eef79e1ce` と同じか確かめます（`shasum -a 256 ~/Downloads/Orchard-Hook-Release-3.1-mac-arm64.zip`）。同じならダブルクリックして展開します。
+<https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.2-v1>
+1. Release ページから `Orchard-Hook-Release-3.2-mac-arm64.zip` をダウンロードし、ZIP の SHA-256 が `1cf32782904b7d3013f6ead4f6f67e3b8c27a9d85f0e9a5f67dd43424d62817e` と同じか確かめます（`shasum -a 256 ~/Downloads/Orchard-Hook-Release-3.2-mac-arm64.zip`）。同じならダブルクリックして展開します。
 2. ターミナルを開き、展開したフォルダへ移動して、中身が正しいか確かめます。
 
 ```sh
-cd ~/Downloads/Orchard-Hook-Release-3.1-mac-arm64
+cd ~/Downloads/Orchard-Hook-Release-3.2-mac-arm64
 shasum -a 256 -c SHA256SUMS
 ```
 
