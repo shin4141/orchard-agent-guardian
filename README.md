@@ -1,8 +1,14 @@
 # Orchard Agent Guardian 🍎
 
-**Orchard Agent Guardian** はOrchard製品群の新しいブランド名です。Mac アプリ **Orchard 🍎 0.4 r4** と公開済みの **Codex Hook（Release 3.3.3）** は別々に配布しています。r4 アプリは、ZIP内の不審な指示の限定的な静的検査、既知SHA-256照合に加え、**`AGENTS.md`・`AGENTS.override.md`・`CLAUDE.md`・`CLAUDE.local.md`・`GEMINI.md`** の変更監視と人間による差分レビューに対応します。r4 アプリに Hook は含まれていません。検査結果は安全保証ではありません。 [Hook README](hook/README.md) · [Release 3.3.3](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.3-v1)
+AI に委ねる仕事は少しずつ広がっていきます。委任が増えても、人が操作を一件ずつ確かめ、承認で防げる量には限りがあります。**Orchard Hook** は、完全隔離と完全信頼の間で、実際のファイルや Git への権限を渡した Codex の操作を実行直前に確認します。Apple Silicon Mac の指定したプロジェクトで動く `PreToolUse` Hook です。
 
-**Brand / release scope:** Orchard Agent Guardian is the new product-family name. The Mac app **Orchard 0.4 r4** and the publicly available **Codex Hook (Release 3.3.3)** are distributed separately. r4 monitors changes to **`AGENTS.md`, `AGENTS.override.md`, `CLAUDE.md`, `CLAUDE.local.md`, and `GEMINI.md`**. The r4 app ships without the Hook. Inspection does not guarantee safety. [Hook README](hook/README.md) · [Release 3.3.3](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.3-v1)
+The work delegated to AI is likely to expand gradually. There is a limit to how much a person can catch by reviewing each approval. **Orchard Hook** sits between complete isolation and full trust. When Codex has real access to files or Git, the `PreToolUse` hook checks actions just before they run in a chosen project on an Apple Silicon Mac.
+
+Codex Hook（Release 3.3.3）と Mac アプリ Orchard 0.4 r4 は別々に配布しています。r4 アプリに Hook は含まれません。Hook の判定は安全を保証するものではありません。
+
+The Codex Hook (Release 3.3.3) and the Orchard 0.4 r4 Mac app are distributed separately. The r4 app ships without the hook. Hook decisions do not guarantee safety.
+
+[Hook README](hook/README.md) · [Hook の比較 / Hook comparison](docs/COMPARISON.md)
 
 **ライセンス / Licensing:** Orchard独自ソフトウェアはMITライセンス。付属するMalwareBazaar SHA-256データには**無料・非商用OSSのOrchardに限定された別の条件付き許諾**が適用され、MITライセンスの対象ではありません。詳細は [r4ライセンス範囲](versions/0.4-build12-r4/LICENSE_SCOPE.md)、[データ出典・条件](versions/0.4-build12-r4/DATA_SOURCES.md)、[第三者ライセンス](versions/0.4-build12-r4/THIRD_PARTY_NOTICES.md) を参照してください。
 
