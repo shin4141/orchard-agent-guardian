@@ -1,8 +1,8 @@
 # Orchard Agent Guardian 🍎
 
-**Orchard Agent Guardian** はOrchard製品群の新しいブランド名です。Mac アプリ **Orchard 🍎 0.4 r4** と公開済みの **Codex Hook（Release 3.3.2）** は別々に配布しています。r4 アプリは、ZIP内の不審な指示の限定的な静的検査、既知SHA-256照合に加え、**`AGENTS.md`・`AGENTS.override.md`・`CLAUDE.md`・`CLAUDE.local.md`・`GEMINI.md`** の変更監視と人間による差分レビューに対応します。r4 アプリに Hook は含まれていません。検査結果は安全保証ではありません。 [Hook README](hook/README.md) · [Release 3.3.2](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.2-v1)
+**Orchard Agent Guardian** はOrchard製品群の新しいブランド名です。Mac アプリ **Orchard 🍎 0.4 r4** と公開済みの **Codex Hook（Release 3.3.3）** は別々に配布しています。r4 アプリは、ZIP内の不審な指示の限定的な静的検査、既知SHA-256照合に加え、**`AGENTS.md`・`AGENTS.override.md`・`CLAUDE.md`・`CLAUDE.local.md`・`GEMINI.md`** の変更監視と人間による差分レビューに対応します。r4 アプリに Hook は含まれていません。検査結果は安全保証ではありません。 [Hook README](hook/README.md) · [Release 3.3.3](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.3-v1)
 
-**Brand / release scope:** Orchard Agent Guardian is the new product-family name. The Mac app **Orchard 0.4 r4** and the publicly available **Codex Hook (Release 3.3.2)** are distributed separately. r4 monitors changes to **`AGENTS.md`, `AGENTS.override.md`, `CLAUDE.md`, `CLAUDE.local.md`, and `GEMINI.md`**. The r4 app ships without the Hook. Inspection does not guarantee safety. [Hook README](hook/README.md) · [Release 3.3.2](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.2-v1)
+**Brand / release scope:** Orchard Agent Guardian is the new product-family name. The Mac app **Orchard 0.4 r4** and the publicly available **Codex Hook (Release 3.3.3)** are distributed separately. r4 monitors changes to **`AGENTS.md`, `AGENTS.override.md`, `CLAUDE.md`, `CLAUDE.local.md`, and `GEMINI.md`**. The r4 app ships without the Hook. Inspection does not guarantee safety. [Hook README](hook/README.md) · [Release 3.3.3](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.3-v1)
 
 **ライセンス / Licensing:** Orchard独自ソフトウェアはMITライセンス。付属するMalwareBazaar SHA-256データには**無料・非商用OSSのOrchardに限定された別の条件付き許諾**が適用され、MITライセンスの対象ではありません。詳細は [r4ライセンス範囲](versions/0.4-build12-r4/LICENSE_SCOPE.md)、[データ出典・条件](versions/0.4-build12-r4/DATA_SOURCES.md)、[第三者ライセンス](versions/0.4-build12-r4/THIRD_PARTY_NOTICES.md) を参照してください。
 
@@ -16,7 +16,7 @@ ReleaseのAssetsから `Orchard-0.4.0-r4-macos-arm64.zip` と `SHA256SUMS` を�
 
 [旧r3のRelease](https://github.com/shin4141/orchard-agent-guardian/releases/tag/v0.4.0-r3) · [旧r3の導入・更新資料](versions/0.4-build12/README.ja.md)
 
-## Codex Hook（Release 3.3.2）/ Codex Hook (Release 3.3.2)
+## Codex Hook（Release 3.3.3）/ Codex Hook (Release 3.3.3)
 
 Orchard は、Codex のシェルコマンドとファイル編集を実行・適用前に確認し、その作用を入力欄の依頼と結びつけられないときに HOLD することがあります。対象は指定した1つのプロジェクトフォルダで、ファイル編集は Codex 内蔵の `apply_patch` によるものです。r4 アプリとは別に配布します。必要かどうかは AI の賢さではなく、AI が持つ権限と、失敗したときに誰が損を負うかで決まります。
 
@@ -24,7 +24,7 @@ Orchard checks Codex shell commands and file edits before execution and can HOLD
 
 [![When do you need Orchard?](hook/docs/boundary.svg)](hook/README.md)
 
-[Hook README](hook/README.md) · [INSTALL（日本語）](hook/INSTALL.ja.md) · [Release 3.3.2](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.2-v1) · [SHA256SUMS](https://github.com/shin4141/orchard-agent-guardian/releases/download/hook-r3.3.2-v1/SHA256SUMS)
+[Hook README](hook/README.md) · [INSTALL（日本語）](hook/INSTALL.ja.md) · [Release 3.3.3](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.3-v1) · [SHA256SUMS](https://github.com/shin4141/orchard-agent-guardian/releases/download/hook-r3.3.3-v1/SHA256SUMS)
 
 ## Orchard Agent Guardian 🍎 — 36-second Brand Concept Film
 
