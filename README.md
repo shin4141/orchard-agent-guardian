@@ -26,6 +26,30 @@ Orchard checks Codex shell commands and file edits before execution and can HOLD
 
 [Hook README](hook/README.md) · [INSTALL（日本語）](hook/INSTALL.ja.md) · [Release 3.3.3](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.3-v1) · [SHA256SUMS](https://github.com/shin4141/orchard-agent-guardian/releases/download/hook-r3.3.3-v1/SHA256SUMS)
 
+### 有料相談 / Paid consultation
+
+**日本語**
+
+CC Safety Net などの無料ツールを入れた状態で、止めたい操作が実際に止まり、普段の作業が通るかを、あなたの Mac で試します。試した範囲で残る穴もお伝えします。
+
+- **個人向け（Mac 1台・1リポジトリ・90分）**　Hook を設定し、止めたい操作と通したい操作をテスト用の素材で実際に試して、結果をお渡しします。先着3件のモニター価格は **22,000円（税込）** です。4件目からは **50,000円前後** を予定しています。
+- **会社向け**　既存の [$1,500 Trial レビュー](hook/PAID_REVIEW.md) をご覧ください。
+- **対応範囲**　Apple Silicon Mac 上の Codex が対象です。Claude Code は準備中です。Linux・Windows・CI は対象外です。
+- **連絡とお支払い**　[X の DM（@DecisionOS）](https://x.com/DecisionOS) または [GitHub プロフィールに掲載のメール](mailto:siriusa.paper@gmail.com) で受け付けます。お支払いは PayPal で、海外からも可能です。
+
+この有料相談の提供実績はまだありません。
+
+**English**
+
+With a free tool such as CC Safety Net installed, we test on your Mac whether the actions you want blocked are actually stopped and your normal work can continue. We report any gaps we find in the scenarios we test.
+
+- **Individuals (one Mac, one repository, 90 minutes).** We configure the hook, test the actions you want blocked and allowed using test fixtures, and send you the results. The pilot price is **¥22,000 including tax** for the first three bookings. We plan to charge **around ¥50,000** from the fourth booking onward.
+- **Companies.** See the existing [$1,500 Trial Review](hook/PAID_REVIEW.md).
+- **Supported setup.** Codex on an Apple Silicon Mac. Claude Code support is in development. Linux, Windows, and CI are outside the scope.
+- **Contact and payment.** Send a DM on [X (@DecisionOS)](https://x.com/DecisionOS) or use the [email listed on the GitHub profile](mailto:siriusa.paper@gmail.com). PayPal is accepted, including from outside Japan.
+
+This paid consultation has no completed client engagements yet.
+
 ## Orchard Agent Guardian 🍎 — 36-second Brand Concept Film
 
 [![Play the Orchard Agent Guardian concept film (36 seconds)](https://shin4141.github.io/orchard-agent-guardian/orchard-agent-guardian-x-thumbnail.jpg)](https://shin4141.github.io/orchard-agent-guardian/)
