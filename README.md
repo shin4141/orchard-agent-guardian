@@ -1,12 +1,12 @@
 # Orchard Agent Guardian 🍎
 
-AI に委ねる仕事は少しずつ広がっていきます。委任が増えても、人が操作を一件ずつ確かめ、承認で防げる量には限りがあります。**Orchard Hook** は、完全隔離と完全信頼の間で、実際のファイルや Git への権限を渡した Codex の操作を実行直前に確認します。Apple Silicon Mac の指定したプロジェクトで動く `PreToolUse` Hook です。
-
 The work delegated to AI is likely to expand gradually. There is a limit to how much a person can catch by reviewing each approval. **Orchard Hook** sits between complete isolation and full trust. When Codex has real access to files or Git, the `PreToolUse` hook checks actions just before they run in a chosen project on an Apple Silicon Mac.
 
-Codex Hook（Release 3.3.3）と Mac アプリ Orchard 0.4 r4 は別々に配布しています。r4 アプリに Hook は含まれません。Hook の判定は安全を保証するものではありません。
+AI に委ねる仕事は少しずつ広がっていきます。委任が増えても、人が操作を一件ずつ確かめ、承認で防げる量には限りがあります。**Orchard Hook** は、完全隔離と完全信頼の間で、実際のファイルや Git への権限を渡した Codex の操作を実行直前に確認します。Apple Silicon Mac の指定したプロジェクトで動く `PreToolUse` Hook です。
 
 The Codex Hook (Release 3.3.3) and the Orchard 0.4 r4 Mac app are distributed separately. The r4 app ships without the hook. Hook decisions do not guarantee safety.
+
+Codex Hook（Release 3.3.3）と Mac アプリ Orchard 0.4 r4 は別々に配布しています。r4 アプリに Hook は含まれません。Hook の判定は安全を保証するものではありません。
 
 [Hook README](hook/README.md) · [Hook の比較 / Hook comparison](docs/COMPARISON.md)
 
