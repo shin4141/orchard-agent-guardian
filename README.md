@@ -9,6 +9,7 @@ The Codex Hook (Release 3.3.3) and the Orchard 0.4 r4 Mac app are distributed se
 Codex Hook（Release 3.3.3）と Mac アプリ Orchard 0.4 r4 は別々に配布しています。r4 アプリに Hook は含まれません。Hook の判定は安全を保証するものではありません。
 
 [Hook README](hook/README.md) · [Hook の比較 / Hook comparison](docs/COMPARISON.md)
+· [NIGHT SHIFT: 8H interactive demo / 体験デモ](https://shin4141.github.io/night-shift-8h/)
 
 **ライセンス / Licensing:** Orchard独自ソフトウェアはMITライセンス。付属するMalwareBazaar SHA-256データには**無料・非商用OSSのOrchardに限定された別の条件付き許諾**が適用され、MITライセンスの対象ではありません。詳細は [r4ライセンス範囲](versions/0.4-build12-r4/LICENSE_SCOPE.md)、[データ出典・条件](versions/0.4-build12-r4/DATA_SOURCES.md)、[第三者ライセンス](versions/0.4-build12-r4/THIRD_PARTY_NOTICES.md) を参照してください。
 
