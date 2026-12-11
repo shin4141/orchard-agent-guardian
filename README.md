@@ -1,5 +1,7 @@
 # Orchard Agent Guardian 🍎
 
+[1 分で体験：NIGHT SHIFT: 8H](https://shin4141.github.io/night-shift-8h/)
+
 The work delegated to AI is likely to expand gradually. There is a limit to how much a person can catch by reviewing each approval. **Orchard Hook** sits between complete isolation and full trust. When Codex has real access to files or Git, the `PreToolUse` hook checks actions just before they run in a chosen project on an Apple Silicon Mac.
 
 AI に委ねる仕事は少しずつ広がっていきます。委任が増えても、人が操作を一件ずつ確かめ、承認で防げる量には限りがあります。**Orchard Hook** は、完全隔離と完全信頼の間で、実際のファイルや Git への権限を渡した Codex の操作を実行直前に確認します。Apple Silicon Mac の指定したプロジェクトで動く `PreToolUse` Hook です。
@@ -42,7 +44,7 @@ CC Safety Net などの無料ツールを入れている方も、入れていな
 - **個人向け（Mac 1台・1リポジトリ・90分）**　Hook を設定し、止めたい操作と通したい操作をテスト用の素材で実際に試して、結果をお渡しします。先着3件のモニター価格は **22,000円（税込）** です。4件目からは **50,000円前後** を予定しています。
 - **会社向け**　既存の [$1,500 Trial レビュー](hook/PAID_REVIEW.md) をご覧ください。
 - **対応範囲**　Apple Silicon Mac 上の Codex が対象です。Claude Code は準備中です。Linux・Windows・CI は対象外です。
-- **連絡とお支払い**　[X の DM（@DecisionOS）](https://x.com/DecisionOS) または [GitHub プロフィールに掲載のメール](mailto:siriusa.paper@gmail.com) で受け付けます。お支払いは PayPal で、海外からも可能です。
+- **連絡とお支払い**　[siriusa.paper@gmail.com](mailto:siriusa.paper@gmail.com?subject=Orchard%20Hook%20%E5%B0%8E%E5%85%A5%E3%81%AE%E7%9B%B8%E8%AB%87) で受け付けます。お支払いは PayPal で、海外からも可能です。
 
 この有料相談の提供実績はまだありません。
 
@@ -53,7 +55,7 @@ I can help whether or not you have a free tool such as CC Safety Net installed. 
 - **Individuals (one Mac, one repository, 90 minutes).** I configure the hook, test the actions you want blocked and allowed using test fixtures, and send you the results. The pilot price is **¥22,000 including tax** for the first three bookings. I plan to charge **around ¥50,000** from the fourth booking onward.
 - **Companies.** See the existing [$1,500 Trial Review](hook/PAID_REVIEW.md).
 - **Supported setup.** Codex on an Apple Silicon Mac. Claude Code support is in development. Linux, Windows, and CI are outside the scope.
-- **Contact and payment.** Send a DM on [X (@DecisionOS)](https://x.com/DecisionOS) or use the [email listed on the GitHub profile](mailto:siriusa.paper@gmail.com). PayPal is accepted, including from outside Japan.
+- **Contact and payment.** Email [siriusa.paper@gmail.com](mailto:siriusa.paper@gmail.com?subject=Orchard%20Hook%20consultation). PayPal is accepted, including from outside Japan.
 
 This paid consultation has no completed client engagements yet.
 
