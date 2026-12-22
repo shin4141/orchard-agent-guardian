@@ -14,6 +14,8 @@ In 3.3.3, a preview could stop partway and still lead to GO. In one recorded cas
 
 Version 3.3.5 returns HOLD in that case. During the first preview in a disposable copy, it also checks for earlier failures in top-level Bash sequences and pipelines. A second preview can still miss those failures.
 
+You cannot install 3.3.5 over 3.3.3. Run the 3.3.3 uninstaller first, then install 3.3.5. The installation guide has the steps in Japanese.
+
 ## Who this is for
 
 Consider Orchard if Codex can access customer data, push to shared repositories, change production systems, or incur charges while you are away. A project limited to reversible work on synthetic data may need fewer checks.
