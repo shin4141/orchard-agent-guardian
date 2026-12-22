@@ -6,9 +6,9 @@ The work delegated to AI is likely to expand gradually. There is a limit to how 
 
 AI に委ねる仕事は少しずつ広がっていきます。委任が増えても、人が操作を一件ずつ確かめ、承認で防げる量には限りがあります。**Orchard Hook** は、完全隔離と完全信頼の間で、実際のファイルや Git への権限を渡した Codex の操作を実行直前に確認します。Apple Silicon Mac の指定したプロジェクトで動く `PreToolUse` Hook です。
 
-The Codex Hook (Release 3.3.3) and the Orchard 0.4 r4 Mac app are distributed separately. The r4 app ships without the hook. Hook decisions do not guarantee safety.
+The Codex Hook (Release 3.3.5) and the Orchard 0.4 r4 Mac app are distributed separately. The r4 app ships without the hook. Hook decisions do not guarantee safety.
 
-Codex Hook（Release 3.3.3）と Mac アプリ Orchard 0.4 r4 は別々に配布しています。r4 アプリに Hook は含まれません。Hook の判定は安全を保証するものではありません。
+Codex Hook（Release 3.3.5）と Mac アプリ Orchard 0.4 r4 は別々に配布しています。r4 アプリに Hook は含まれません。Hook の判定は安全を保証するものではありません。
 
 [Hook README](hook/README.md) · [Hook の比較 / Hook comparison](docs/COMPARISON.md)
 · [NIGHT SHIFT: 8H interactive demo / 体験デモ](https://shin4141.github.io/night-shift-8h/)
@@ -25,7 +25,7 @@ ReleaseのAssetsから `Orchard-0.4.0-r4-macos-arm64.zip` と `SHA256SUMS` を�
 
 [旧r3のRelease](https://github.com/shin4141/orchard-agent-guardian/releases/tag/v0.4.0-r3) · [旧r3の導入・更新資料](versions/0.4-build12/README.ja.md)
 
-## Codex Hook（Release 3.3.3）/ Codex Hook (Release 3.3.3)
+## Codex Hook（Release 3.3.5）/ Codex Hook (Release 3.3.5)
 
 Orchard は、Codex のシェルコマンドとファイル編集を実行・適用前に確認し、その作用を入力欄の依頼と結びつけられないときに HOLD することがあります。対象は指定した1つのプロジェクトフォルダで、ファイル編集は Codex 内蔵の `apply_patch` によるものです。r4 アプリとは別に配布します。必要かどうかは AI の賢さではなく、AI が持つ権限と、失敗したときに誰が損を負うかで決まります。
 
@@ -33,7 +33,7 @@ Orchard checks Codex shell commands and file edits before execution and can HOLD
 
 [![When do you need Orchard?](hook/docs/boundary.svg)](hook/README.md)
 
-[Hook README](hook/README.md) · [INSTALL（日本語）](hook/INSTALL.ja.md) · [Release 3.3.3](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.3-v1) · [SHA256SUMS](https://github.com/shin4141/orchard-agent-guardian/releases/download/hook-r3.3.3-v1/SHA256SUMS)
+[Hook README](hook/README.md) · [INSTALL（日本語）](hook/INSTALL.ja.md) · [Release 3.3.5](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.5-v1) · [SHA256SUMS](https://github.com/shin4141/orchard-agent-guardian/releases/download/hook-r3.3.5-v1/SHA256SUMS)
 
 ### 有料相談 / Paid consultation
 

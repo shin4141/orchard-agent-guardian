@@ -1,6 +1,6 @@
 # Security Policy
 
-This policy covers only the latest public release of the Orchard Codex Hook, currently [Release 3.3.3](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.3-v1).
+This policy covers only the latest public release of the Orchard Codex Hook, currently [Release 3.3.5](https://github.com/shin4141/orchard-agent-guardian/releases/tag/hook-r3.3.5-v1).
 
 ## Reporting a vulnerability
 
